@@ -1,0 +1,91 @@
+/* VRCT-TTS 本体のアクセント (ティール #48a495) に揃える。
+   ライトは白地で本文の基準 (4.5:1) を満たすよう暗いティール (#276b5e は約 6.2:1) */
+:root {
+  --ifm-color-primary: #276b5e;
+  --ifm-color-primary-dark: #236055;
+  --ifm-color-primary-darker: #215b50;
+  --ifm-color-primary-darkest: #1b4b42;
+  --ifm-color-primary-light: #2b7667;
+  --ifm-color-primary-lighter: #2d7b6c;
+  --ifm-color-primary-lightest: #338b7a;
+  --shot-bg: #121615;
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #61b4a7;
+  --ifm-color-primary-dark: #4fab9c;
+  --ifm-color-primary-darker: #4aa294;
+  --ifm-color-primary-darkest: #3d867a;
+  --ifm-color-primary-light: #73bdb2;
+  --ifm-color-primary-lighter: #7cc1b7;
+  --ifm-color-primary-lightest: #97cec6;
+}
+
+/* スクリーンショット: 角を丸め、縁を付ける */
+.markdown img {
+  display: block;
+  border-radius: 8px;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  background-color: var(--shot-bg);
+  margin: 0.5rem 0 1.25rem;
+}
+
+/* 表は本文の幅いっぱいに揃える */
+.markdown table {
+  display: table;
+  width: 100%;
+}
+
+/* トップ: 入口のボタンと目的別のカード */
+.home-lead {
+  font-size: 1.15rem;
+  margin-bottom: 1.25rem;
+}
+
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0 0 1.5rem;
+}
+
+.home-actions .button {
+  flex: 1 1 12rem;
+  max-width: 18rem;
+}
+
+[data-theme='dark'] .home-actions .button--primary {
+  color: #0f2622;
+}
+
+.home-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 0.75rem;
+  margin: 1rem 0 2rem;
+}
+
+.home-card {
+  display: block;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 10px;
+  color: inherit;
+}
+
+.home-card:hover {
+  border-color: var(--ifm-color-primary);
+  color: inherit;
+  text-decoration: none;
+}
+
+.home-card strong {
+  display: block;
+  color: var(--ifm-color-primary);
+  margin-bottom: 0.25rem;
+}
+
+.home-card span {
+  font-size: 0.9rem;
+  color: var(--ifm-color-emphasis-700);
+}

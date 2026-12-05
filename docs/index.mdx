@@ -1,0 +1,53 @@
+---
+slug: /
+sidebar_position: 1
+title: VRCT-TTS とは
+description: VRCT の原文や訳文を好きな声で読み上げる Windows アプリ VRCT-TTS の使い方です。
+---
+
+import Link from '@docusaurus/Link';
+
+# VRCT-TTS
+
+<p className="home-lead">
+  VRChat で、<strong>フレンドの言葉を日本語で聞く</strong>、<strong>自分の返事を好きな声で届ける</strong>ための Windows アプリです。VRCT が音声認識と翻訳を行い、VRCT-TTS がその原文や訳文を読み上げます。
+</p>
+
+<div className="home-actions">
+  <Link className="button button--primary button--lg" to="https://github.com/misyaguziya/VRCT-TTS/releases/latest">ダウンロード（GitHub）</Link>
+  <Link className="button button--secondary button--lg" to="/start/install">はじめる</Link>
+</div>
+
+![メイン画面。ボイチェンは自分の発話を CABLE Input へ、読み上げは相手の訳文をヘッドホンへ送る。下部には読み上げログと手入力欄がある](./img/main-window.png)
+
+このドキュメントは VRCT-TTS v2.0.0 に対応しています。
+
+## 目的から探す
+
+<div className="home-cards">
+  <Link className="home-card" to="/start/install"><strong>はじめて使う</strong><span>インストールから、訳文が聞こえるまで</span></Link>
+  <Link className="home-card" to="/main"><strong>画面の見かた</strong><span>ルート、読み上げログ、手入力</span></Link>
+  <Link className="home-card" to="/voice-changer"><strong>自分の声を届ける</strong><span>仮想マイクで、選んだ声を VRChat へ</span></Link>
+  <Link className="home-card" to="/voices"><strong>声を増やす</strong><span>VOICEVOX の声、ローカル TTS、自分の声</span></Link>
+  <Link className="home-card" to="/settings"><strong>設定を調べる</strong><span>設定画面の項目の一覧</span></Link>
+  <Link className="home-card" to="/faq"><strong>うまく動かない</strong><span>よくある症状と、不具合の報告</span></Link>
+</div>
+
+## できること
+
+| やりたいこと | 使うルート | 音が届く場所 |
+| --- | --- | --- |
+| 相手の「Can you hear me?」を「聞こえますか？」と聞く | **読み上げ**で、相手の発話の「訳文」を読む | 自分のヘッドホン |
+| 自分の「聞こえます」を、ずんだもんの声で返す | **ボイチェン**で、自分の発話の「原文」を読む | 仮想マイクを通じて VRChat の相手へ |
+
+- 日本語は内蔵の **VOICEVOX** で読み上げます。VOICEVOX を別に起動する必要はありません。
+- 日本語以外は Google のオンライン読み上げで読みます。GPU があれば、ローカルで動く **Qwen3-TTS**（多言語）や **Irodori-TTS**（日本語・自分の声に似せる）も使えます。
+- 声を出しづらいときは、文章を入力して読み上げられます。
+- 画面の表示は、日本語・English・한국어・繁體中文・简体中文から選べます。
+
+## 必要な環境
+
+- Windows 10 / 11（x64）
+- [VRCT](https://github.com/misyaguziya/VRCT) 本体（WebSocket サーバーを有効にして使います）
+- 自分の声を届けるときは、[VB-CABLE](https://vb-audio.com/Cable/) などの仮想オーディオデバイス
+- 初回の声のダウンロードと、日本語以外の読み上げ（Google）にはインターネット接続

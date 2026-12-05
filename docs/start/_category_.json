@@ -1,0 +1,9 @@
+{
+  "label": "はじめに",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "slug": "/start",
+    "description": "インストールから、相手の訳文がヘッドホンで聞こえるまでです。上から順に進めてください。"
+  }
+}
